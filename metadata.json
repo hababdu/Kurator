@@ -1,0 +1,6 @@
+{
+  "name": "Kurator Assistant",
+  "description": "O‘quv markaz kuratorlari, o‘qituvchilar va talabalar uchun Telegram Mini App boshqaruv tizimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
